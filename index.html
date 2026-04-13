@@ -7,16 +7,16 @@
 <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
 <style>
   :root {
-    --bg: #0f0f0f;
-    --card: #1a1a1a;
-    --card-hover: #222;
-    --border: #2a2a2a;
-    --accent: #7c5cfc;
-    --accent2: #ff6b35;
-    --accent3: #00d4aa;
-    --text: #e8e8e8;
-    --text-dim: #888;
-    --text-muted: #555;
+    --bg: #ffffff;
+    --card: #f8f8fa;
+    --card-hover: #f0f0f4;
+    --border: #e2e2e8;
+    --accent: #6c47ff;
+    --accent2: #e85d2a;
+    --accent3: #00a67d;
+    --text: #1a1a1a;
+    --text-dim: #555;
+    --text-muted: #999;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
@@ -32,7 +32,7 @@
   /* Nav */
   nav {
     position: sticky; top: 0; z-index: 100;
-    background: rgba(15,15,15,0.85);
+    background: rgba(255,255,255,0.9);
     backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--border);
     padding: 12px 0;
@@ -51,7 +51,7 @@
   }
   nav a:hover, nav a.active {
     color: var(--accent); border-color: var(--accent);
-    background: rgba(124,92,252,0.08);
+    background: rgba(108,71,255,0.06);
   }
 
   /* Hero */
@@ -73,7 +73,7 @@
     font-size: clamp(28px, 5vw, 48px);
     font-weight: 800;
     margin-bottom: 16px;
-    background: linear-gradient(135deg, #fff 30%, var(--accent));
+    background: linear-gradient(135deg, #1a1a1a 30%, var(--accent));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
   }
@@ -188,7 +188,7 @@
     width: 12px; height: 12px;
     border-radius: 50%;
     background: var(--accent);
-    border: 2px solid var(--bg);
+    border: 2px solid #fff;
   }
   .tl-item.done::before { background: var(--accent3); }
   .tl-item.current::before {
@@ -219,9 +219,9 @@
     margin-top: 8px;
     margin-right: 4px;
   }
-  .tag-done { background: rgba(0,212,170,0.15); color: var(--accent3); }
-  .tag-wip { background: rgba(255,107,53,0.15); color: var(--accent2); }
-  .tag-plan { background: rgba(124,92,252,0.15); color: var(--accent); }
+  .tag-done { background: rgba(0,166,125,0.1); color: var(--accent3); }
+  .tag-wip { background: rgba(232,93,42,0.1); color: var(--accent2); }
+  .tag-plan { background: rgba(108,71,255,0.1); color: var(--accent); }
 
   /* Phase Flow */
   .phase-flow {
@@ -368,9 +368,9 @@
     font-size: 11px;
     font-weight: 600;
   }
-  .badge-auto { background: rgba(124,92,252,0.15); color: var(--accent); }
-  .badge-modal { background: rgba(0,212,170,0.15); color: var(--accent3); }
-  .badge-manual { background: rgba(255,107,53,0.15); color: var(--accent2); }
+  .badge-auto { background: rgba(108,71,255,0.1); color: var(--accent); }
+  .badge-modal { background: rgba(0,166,125,0.1); color: var(--accent3); }
+  .badge-manual { background: rgba(232,93,42,0.1); color: var(--accent2); }
 
   /* Before/After */
   .compare {
@@ -441,7 +441,7 @@
     border-radius: 4px;
     font-size: 10px;
     margin-top: 6px;
-    background: rgba(124,92,252,0.12);
+    background: rgba(108,71,255,0.08);
     color: var(--accent);
   }
 
@@ -573,11 +573,11 @@ graph LR
   C --> D["수정할 거 있으면<br/>대화로 수정"]
   D --> E["확정 → 예약발송<br/>끝!"]
 
-  style A fill:#7c5cfc,stroke:#7c5cfc,color:#fff
-  style B fill:#1a1a2e,stroke:#7c5cfc,color:#fff
-  style C fill:#1a1a2e,stroke:#00d4aa,color:#fff
-  style D fill:#1a1a2e,stroke:#facc15,color:#fff
-  style E fill:#00d4aa,stroke:#00d4aa,color:#000
+  style A fill:#6c47ff,stroke:#6c47ff,color:#fff
+  style B fill:#ede9ff,stroke:#6c47ff,color:#1a1a1a
+  style C fill:#e6f7f0,stroke:#00a67d,color:#1a1a1a
+  style D fill:#fffbe6,stroke:#f59e0b,color:#1a1a1a
+  style E fill:#00a67d,stroke:#00a67d,color:#fff
       </div>
     </div>
 
@@ -673,15 +673,15 @@ graph LR
 
     <!-- 월간 절감 요약 -->
     <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 32px;">
-      <div style="background: linear-gradient(135deg, rgba(124,92,252,0.12), rgba(0,212,170,0.08)); border: 1px solid var(--accent); border-radius: 12px; padding: 24px; text-align: center;">
+      <div style="background: linear-gradient(135deg, rgba(108,71,255,0.06), rgba(0,166,125,0.06)); border: 1px solid var(--accent); border-radius: 12px; padding: 24px; text-align: center;">
         <div style="font-size: 32px; font-weight: 800; color: var(--accent);">89%</div>
         <div style="font-size: 12px; color: var(--text-dim); margin-top: 4px;">시간 절감<br><span style="color: var(--text-muted);">6시간 → 40분</span></div>
       </div>
-      <div style="background: linear-gradient(135deg, rgba(124,92,252,0.12), rgba(0,212,170,0.08)); border: 1px solid var(--accent); border-radius: 12px; padding: 24px; text-align: center;">
+      <div style="background: linear-gradient(135deg, rgba(108,71,255,0.06), rgba(0,166,125,0.06)); border: 1px solid var(--accent); border-radius: 12px; padding: 24px; text-align: center;">
         <div style="font-size: 32px; font-weight: 800; color: var(--accent);">~15시간/월</div>
         <div style="font-size: 12px; color: var(--text-dim); margin-top: 4px;">월간 절감<br><span style="color: var(--text-muted);">월 2~3건 기준</span></div>
       </div>
-      <div style="background: linear-gradient(135deg, rgba(124,92,252,0.12), rgba(0,212,170,0.08)); border: 1px solid var(--accent); border-radius: 12px; padding: 24px; text-align: center;">
+      <div style="background: linear-gradient(135deg, rgba(108,71,255,0.06), rgba(0,166,125,0.06)); border: 1px solid var(--accent); border-radius: 12px; padding: 24px; text-align: center;">
         <div style="font-size: 32px; font-weight: 800; color: var(--accent);">0건</div>
         <div style="font-size: 12px; color: var(--text-dim); margin-top: 4px;">누락 가능성<br><span style="color: var(--text-muted);">타임라인이 관리</span></div>
       </div>
@@ -757,11 +757,11 @@ graph TB
   K --> R
   F --> T
 
-  style TRIGGER fill:#1a1a2e,stroke:#7c5cfc,color:#fff
-  style CLAUDE fill:#1a1a2e,stroke:#7c5cfc,color:#fff
-  style N8N fill:#1a2e1a,stroke:#00d4aa,color:#fff
-  style CHANNELS fill:#2e1a1a,stroke:#ff6b35,color:#fff
-  style INFRA fill:#1a1a1a,stroke:#444,color:#fff
+  style TRIGGER fill:#ede9ff,stroke:#6c47ff,color:#1a1a1a
+  style CLAUDE fill:#ede9ff,stroke:#6c47ff,color:#1a1a1a
+  style N8N fill:#e6f7f0,stroke:#00a67d,color:#1a1a1a
+  style CHANNELS fill:#fff0eb,stroke:#e85d2a,color:#1a1a1a
+  style INFRA fill:#f8f8fa,stroke:#ccc,color:#1a1a1a
       </div>
     </div>
 
@@ -1028,8 +1028,8 @@ graph LR
   F --> G["dispatcher<br/>Slack 전달"]
   G --> H["director<br/>최종 검수"]
 
-  style A fill:#7c5cfc,stroke:#7c5cfc,color:#fff
-  style H fill:#00d4aa,stroke:#00d4aa,color:#000
+  style A fill:#6c47ff,stroke:#6c47ff,color:#fff
+  style H fill:#00a67d,stroke:#00a67d,color:#fff
       </div>
     </div>
   </div>
@@ -1043,56 +1043,56 @@ graph LR
 
     <div class="tech-grid">
       <div class="tech-item">
-        <div class="tech-icon" style="background: rgba(124,92,252,0.15);">&#129302;</div>
+        <div class="tech-icon" style="background: rgba(108,71,255,0.1);">&#129302;</div>
         <div class="tech-info">
           <h4>Claude Code (Opus/Sonnet/Haiku)</h4>
           <p>AI 에이전트 팀 오케스트레이션. 카피 생성, 코드 실행, API 호출까지 CLI 하나로.</p>
         </div>
       </div>
       <div class="tech-item">
-        <div class="tech-icon" style="background: rgba(255,107,53,0.15);">&#9881;</div>
+        <div class="tech-icon" style="background: rgba(232,93,42,0.1);">&#9881;</div>
         <div class="tech-info">
           <h4>n8n (Self-hosted)</h4>
           <p>알림톡 크론 자동화. Slack Block Kit 모달. 맥북 꺼도 돌아가는 독립 워크플로우.</p>
         </div>
       </div>
       <div class="tech-item">
-        <div class="tech-icon" style="background: rgba(0,212,170,0.15);">&#128451;</div>
+        <div class="tech-icon" style="background: rgba(0,166,125,0.1);">&#128451;</div>
         <div class="tech-info">
           <h4>Supabase (PostgreSQL)</h4>
           <p>회원 DB, 프로그램 DB, 신청 내역. n8n과 Claude Code 모두 접근.</p>
         </div>
       </div>
       <div class="tech-item">
-        <div class="tech-icon" style="background: rgba(250,204,21,0.15);">&#128172;</div>
+        <div class="tech-icon" style="background: rgba(250,204,21,0.1);">&#128172;</div>
         <div class="tech-info">
           <h4>SOLAPI</h4>
           <p>알림톡 + 친구톡 발송 API. 카카오 비즈니스 채널 연동. 템플릿 변수 치환.</p>
         </div>
       </div>
       <div class="tech-item">
-        <div class="tech-icon" style="background: rgba(124,92,252,0.08);">&#128172;</div>
+        <div class="tech-icon" style="background: rgba(108,71,255,0.06);">&#128172;</div>
         <div class="tech-info">
           <h4>Slack MCP</h4>
           <p>카피 미리보기 전달, 승인 인터페이스, 팀 커뮤니케이션 허브.</p>
         </div>
       </div>
       <div class="tech-item">
-        <div class="tech-icon" style="background: rgba(66,133,244,0.15);">&#127912;</div>
+        <div class="tech-icon" style="background: rgba(66,133,244,0.1);">&#127912;</div>
         <div class="tech-info">
           <h4>Gemini API</h4>
           <p>카플친 배너/인스타 캐러셀 배경 이미지 생성. 텍스트 없이 주제만.</p>
         </div>
       </div>
       <div class="tech-item">
-        <div class="tech-icon" style="background: rgba(255,107,53,0.08);">&#128279;</div>
+        <div class="tech-icon" style="background: rgba(232,93,42,0.06);">&#128279;</div>
         <div class="tech-info">
           <h4>Bitly API</h4>
           <p>오카방 3방 각각 다른 단축URL (UTM 추적용). 21개 UTM 규칙 자동 적용.</p>
         </div>
       </div>
       <div class="tech-item">
-        <div class="tech-icon" style="background: rgba(0,212,170,0.08);">&#128196;</div>
+        <div class="tech-icon" style="background: rgba(0,166,125,0.06);">&#128196;</div>
         <div class="tech-info">
           <h4>PRD 9개 + 에이전트 6종</h4>
           <p>삼단구조: 스킬(파이프라인) + 에이전트(역할) + PRD(규칙 원본). 2,500줄+ 문서.</p>
@@ -1245,23 +1245,23 @@ graph LR
   // Mermaid init
   mermaid.initialize({
     startOnLoad: true,
-    theme: 'dark',
+    theme: 'base',
     themeVariables: {
-      primaryColor: '#7c5cfc',
-      primaryTextColor: '#e8e8e8',
-      primaryBorderColor: '#7c5cfc',
-      lineColor: '#555',
-      secondaryColor: '#1a1a2e',
-      tertiaryColor: '#1a1a1a',
-      noteTextColor: '#e8e8e8',
-      noteBkgColor: '#1a1a2e',
-      textColor: '#e8e8e8',
-      mainBkg: '#1a1a2e',
-      actorBkg: '#1a1a2e',
-      actorBorder: '#7c5cfc',
-      actorTextColor: '#e8e8e8',
-      signalColor: '#888',
-      signalTextColor: '#e8e8e8',
+      primaryColor: '#ede9ff',
+      primaryTextColor: '#1a1a1a',
+      primaryBorderColor: '#6c47ff',
+      lineColor: '#999',
+      secondaryColor: '#f0f8f5',
+      tertiaryColor: '#f8f8fa',
+      noteTextColor: '#1a1a1a',
+      noteBkgColor: '#ede9ff',
+      textColor: '#1a1a1a',
+      mainBkg: '#ede9ff',
+      actorBkg: '#ede9ff',
+      actorBorder: '#6c47ff',
+      actorTextColor: '#1a1a1a',
+      signalColor: '#555',
+      signalTextColor: '#1a1a1a',
     },
     flowchart: { curve: 'basis', padding: 16 },
     sequence: { mirrorActors: false },
